@@ -1,20 +1,18 @@
 # 👋 Hello, I'm Modupe Marvellous
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Frontend+Developer;React+%26+TypeScript+Enthusiast;Open+Source+Contributor;Building+Beautiful+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Software+Developer;React+%26+TypeScript+Enthusiast;Open+Source+Contributor;Building+Beautiful+User+Experiences" alt="Typing SVG" />
 </div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Frontend Developer** with over **4 years of experience** crafting responsive, user-centric web applications. I specialize in **React**, **TypeScript**, and modern JavaScript frameworks, with a passion for creating seamless digital experiences that users love.
+I'm a **Software Developer** with over **5 years of experience** crafting responsive, user-centric web and mobile applications. I specialize in **React**, **TypeScript**,**Node.js** and modern JavaScript frameworks, with a passion for creating seamless digital experiences that users love.
 
 - 🔭 Currently working on **SaaS platforms** and **CMS solutions**
-- 🌱 Learning advanced **Node.js** and exploring **cloud technologies**
-- 👯 Open to collaborating on **React projects** and **open source contributions**
-- 💬 Ask me about **React**, **TypeScript**, **responsive design**, or **API integrations**
-- ⚡ Fun fact: I once improved user satisfaction by **45%** through pixel-perfect UI implementation
+- 🌱 Learning advanced **Artificial Intelligence** and exploring **cloud technologies**
+- 👯 Open to collaborating on ** projects** and **open source contributions**
 
 ---
 
